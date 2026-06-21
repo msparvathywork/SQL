@@ -137,32 +137,75 @@ A collection of SQL concepts, PostgreSQL notes, and LeetCode SQL solutions for b
 
 ---
 ```text
+## Folder Structure
+
+```text
 sql/
 │
 ├── README.md
 │
 ├── basics/
+│   ├── primary-key-vs-foreign-key.md
+│   ├── constraints.md
+│   ├── datatypes.md
+│   └── null-handling.md
+│
 ├── joins/
+│   ├── inner-join.md
+│   ├── left-join.md
+│   ├── right-join.md
+│   ├── full-outer-join.md
+│   ├── cross-join.md
+│   └── self-join.md
+│
 ├── aggregation/
+│   ├── count.md
+│   ├── sum.md
+│   ├── avg.md
+│   ├── group-by.md
+│   └── having.md
+│
 ├── subqueries/
+│   ├── nested-subqueries.md
+│   └── correlated-subqueries.md
+│
 ├── window-functions/
+│   ├── row-number.md
+│   ├── rank.md
+│   ├── dense-rank.md
+│   ├── lead.md
+│   └── lag.md
+│
 ├── postgresql/
+│   ├── json-vs-jsonb.md
+│   ├── serial.md
+│   ├── uuid.md
+│   ├── arrays.md
+│   └── materialized-views.md
 │
 └── leetcode-sql/
     │
     ├── easy/
     │   ├── 175-combine-two-tables.sql
     │   ├── 181-employees-earning-more-than-their-managers.sql
-    │   └── ...
+    │   ├── 182-duplicate-emails.sql
+    │   ├── 183-customers-who-never-order.sql
+    │   └── 196-delete-duplicate-emails.sql
     │
     ├── medium/
     │   ├── 176-second-highest-salary.sql
     │   ├── 177-nth-highest-salary.sql
-    │   └── ...
+    │   ├── 178-rank-scores.sql
+    │   ├── 180-consecutive-numbers.sql
+    │   └── 184-department-highest-salary.sql
     │
     └── hard/
         ├── 185-department-top-three-salaries.sql
-        └── 262-trips-and-users.sql
+        ├── 262-trips-and-users.sql
+        ├── 601-human-traffic-of-stadium.sql
+        └── 615-average-salary-departments-vs-company.sql
+```
+
 
 ```
 
